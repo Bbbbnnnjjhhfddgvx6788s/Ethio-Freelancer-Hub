@@ -1,0 +1,6 @@
+{
+  "name": "Ethio Freelancer Hub",
+  "description": "Ethio Freelancer Hub connects Ethiopian remote talent with international clients using AI-driven automated vetting and smart job matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
